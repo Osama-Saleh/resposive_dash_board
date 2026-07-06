@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:responsive_dash_board/feature/dash_board/widgets/all_expenses_items_list_view.dart';
 import 'package:responsive_dash_board/feature/dash_board/widgets/custom_drawer.dart';
+import 'package:responsive_dash_board/feature/dash_board/widgets/quick_invoice_view.dart';
 
 class DeskTopView extends StatelessWidget {
   const DeskTopView({super.key});
@@ -10,8 +12,17 @@ class DeskTopView extends StatelessWidget {
       body: Row(
         children: [
           const Expanded(child: CustomDrawer()),
-          const Expanded(flex: 2, child: Center(child: Text('Dashboard'))),
-          
+          SizedBox(width: 14),
+          Expanded(
+            flex: 2,
+            child: Column(
+              children: [
+                AllExpensesItemsListView(),
+                SizedBox(height: 14),
+                QuickInvoiceView(),
+              ],
+            ),
+          ),
         ],
       ),
     );

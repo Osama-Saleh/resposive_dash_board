@@ -10,6 +10,11 @@ class DashBoard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: DashBoardView());
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(scaffoldBackgroundColor: Color(0xffF7F9FA)),
+
+      home: DashBoardView(),
+    );
   }
 }
