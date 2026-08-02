@@ -15,6 +15,8 @@ class AppImage {
   static const String imagesBalance = 'assets/images/balance.svg';
   static const String imagesDashboard = 'assets/images/dashboard.svg';
   static const String imagesExpenses = 'assets/images/expenses.svg';
+  static const String imagesGalary = 'assets/images/galary.svg';
+  static const String imagesImagesBackgroundCard = 'assets/images/imagesBackgroundCard.png';
   static const String imagesIncome = 'assets/images/income.svg';
   static const String imagesLogout = 'assets/images/logout.svg';
   static const String imagesMyInvestment = 'assets/images/my_investment.svg';
