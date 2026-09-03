@@ -8,7 +8,7 @@ class HeaderAllExpenses extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Text('All Expenses', style: AppTextStyles.styleSemiBold20),
+        Text('All Expenses', style: AppTextStyles.styleSemiBold20(context)),
         Spacer(),
         Container(
           decoration: BoxDecoration(
@@ -19,7 +19,7 @@ class HeaderAllExpenses extends StatelessWidget {
           child: Row(
             spacing: 10,
             children: [
-              Text('Monthly', style: AppTextStyles.styleMedium16),
+              Text('Monthly', style: AppTextStyles.styleMedium16(context)),
               Transform.rotate(
                 angle: 4.7,
                 child: Icon(Icons.arrow_back_ios_new_rounded),

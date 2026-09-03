@@ -16,7 +16,7 @@ class TitleWithCustomTextField extends StatelessWidget {
       spacing: 8,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(title, style: AppTextStyles.styleMedium16),
+        Text(title, style: AppTextStyles.styleMedium16(context)),
         CustomTextFormFiled(hintText: hintText),
       ],
     );

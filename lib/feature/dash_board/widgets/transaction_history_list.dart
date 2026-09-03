@@ -26,13 +26,10 @@ class TransactionHistoryList extends StatelessWidget {
   ];
   @override
   Widget build(BuildContext context) {
-    return ListView.builder(
-      shrinkWrap: true,
-      physics: NeverScrollableScrollPhysics(),
-      itemCount: transactionHistoryModel.length,
-      itemBuilder: (context, index) {
-        return TransactionHistoryItem(model: transactionHistoryModel[index]);
-      },
+
+    return Column(
+children: transactionHistoryModel.map((e)=>TransactionHistoryItem(model: e)).toList(),
     );
+    
   }
 }

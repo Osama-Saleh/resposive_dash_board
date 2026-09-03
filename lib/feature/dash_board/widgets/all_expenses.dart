@@ -29,11 +29,10 @@ class InActivExpensesItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(12),
-
+        borderRadius: BorderRadius.circular(8),
         border: Border.all(color: Color(0xffF1F1F1)),
       ),
-      padding: EdgeInsets.all(14),
+      padding: EdgeInsets.all(8),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -54,11 +53,11 @@ class ActivExpensesItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(8),
         color: Color(0xff4EB7F2),
         border: Border.all(color: Color(0xff4EB7F2)),
       ),
-      padding: EdgeInsets.all(14),
+      padding: EdgeInsets.all(8),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

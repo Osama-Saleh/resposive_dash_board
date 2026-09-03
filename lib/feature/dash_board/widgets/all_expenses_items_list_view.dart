@@ -47,30 +47,30 @@ class _AllExpensesItemsListViewState extends State<AllExpensesItemsListView> {
         children: [
           HeaderAllExpenses(),
           SizedBox(height: 14),
-          Row(
-            children: allExpensesItemModel.asMap().entries.map((e) {
-              int index = e.key;
-              var item = e.value;
-              return Expanded(
-                child: InkWell(
-                  onTap: () {
-                    if (selectedIndex != index) {
-                      print('object ${index}');
-                      setState(() {
-                        selectedIndex = index;
-                      });
-                    }
-                  },
-                  child: Padding(
-                    padding: EdgeInsets.all(index == 1 ? 8.0 : 0),
+          IntrinsicHeight(
+            child: Row(
+              spacing: 12,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: allExpensesItemModel.asMap().entries.map((e) {
+                int index = e.key;
+                var item = e.value;
+                return Expanded(
+                  child: InkWell(
+                    onTap: () {
+                      if (selectedIndex != index) {
+                        setState(() {
+                          selectedIndex = index;
+                        });
+                      }
+                    },
                     child: AllExpenses(
                       expensesItemModel: item,
                       isActive: selectedIndex == index,
                     ),
                   ),
-                ),
-              );
-            }).toList(),
+                );
+              }).toList(),
+            ),
           ),
         ],
       ),

@@ -15,11 +15,15 @@ class UserInfoListTile extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       elevation: 0,
-      color:const Color(0xffFAFAFA),
+      color: const Color(0xffFAFAFA),
       child: ListTile(
         leading: SvgPicture.asset(image),
-        title: Text(title, style: AppTextStyles.styleSemiBold16),
-        subtitle: Text(title, style: AppTextStyles.styleRegular12),
+        title: FittedBox(
+          alignment: AlignmentDirectional.centerStart,
+          fit: BoxFit.scaleDown,
+          child: Text(title, style: AppTextStyles.styleSemiBold16(context)),
+        ),
+        subtitle: Text(title, style: AppTextStyles.styleRegular12(context)),
       ),
     );
   }

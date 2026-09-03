@@ -43,7 +43,7 @@ class QuickInvoiceForm extends StatelessWidget {
                 spacing: 8,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('Item mount', style: AppTextStyles.styleMedium16),
+                  Text('Item mount', style: AppTextStyles.styleMedium16(context)),
 
                   CurrencySelector(),
                 ],

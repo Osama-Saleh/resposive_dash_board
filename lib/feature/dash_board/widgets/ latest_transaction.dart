@@ -39,7 +39,7 @@ class LatestTransaction extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('Latest Transaction', style: AppTextStyles.styleSemiBold16),
+        Text('Latest Transaction', style: AppTextStyles.styleSemiBold16(context)),
         SizedBox(height: 12),
         ScrollConfiguration(
           behavior: ScrollConfiguration.of(context).copyWith(

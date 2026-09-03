@@ -13,16 +13,16 @@ class TransactionHistoryItem extends StatelessWidget {
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
 
       child: ListTile(
-        title: Text(model.title, style: AppTextStyles.styleSemiBold16),
+        title: Text(model.title, style: AppTextStyles.styleSemiBold16(context)),
         subtitle: Text(
           model.subTitle,
-          style: AppTextStyles.styleRegular16.copyWith(
+          style: AppTextStyles.styleRegular16(context).copyWith(
             color: Color(0xffAAAAAA),
           ),
         ),
         trailing: Text(
           model.price,
-          style: AppTextStyles.styleSemiBold20.copyWith(
+          style: AppTextStyles.styleSemiBold20(context).copyWith(
             color: model.isWithdraw ? Color(0xffF3735E) : Color(0xff7DD97B),
           ),
         ),

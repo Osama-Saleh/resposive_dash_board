@@ -9,6 +9,8 @@ class SectionCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    double width = MediaQuery.sizeOf(context).width;
+    
     return Container(
       decoration: BoxDecoration(
         color: Colors.white,
@@ -17,16 +19,15 @@ class SectionCard extends StatelessWidget {
       padding: EdgeInsets.all(10),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
-
         mainAxisSize: MainAxisSize.min,
         children: [
-          Text('My Card', style: AppTextStyles.styleSemiBold20),
+          Text('My Card', style: AppTextStyles.styleSemiBold20(context)),
           SizedBox(height: 10),
           MyCardsPages(),
           Divider(color: Colors.grey.shade300, height: 30),
           TransactionHistory(),
           SizedBox(height: 10),
-          Expanded(child: Income()),
+          width >= 1200 ? Expanded(child: Income()) : Income(),
         ],
       ),
     );

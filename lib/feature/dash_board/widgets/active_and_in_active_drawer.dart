@@ -29,7 +29,14 @@ class InActiveDrawer extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: SvgPicture.asset(drawerItemModel.image),
-      title: Text(drawerItemModel.title, style: AppTextStyles.styleMedium16),
+      title: FittedBox(
+        alignment: AlignmentDirectional.centerStart,
+        fit: BoxFit.scaleDown,
+        child: Text(
+          drawerItemModel.title,
+          style: AppTextStyles.styleMedium16(context),
+        ),
+      ),
     );
   }
 }
@@ -43,7 +50,14 @@ class ActiveDrawer extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: SvgPicture.asset(drawerItemModel.image),
-      title: Text(drawerItemModel.title, style: AppTextStyles.styleBold16),
+      title: FittedBox(
+        alignment: AlignmentDirectional.centerStart,
+        fit: BoxFit.scaleDown,
+        child: Text(
+          drawerItemModel.title,
+          style: AppTextStyles.styleBold16(context),
+        ),
+      ),
       trailing: Container(width: 3.27, color: Color(0xff4EB7F2)),
     );
   }

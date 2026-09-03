@@ -13,7 +13,7 @@ class CustomTextFormFiled extends StatelessWidget {
     return TextFormField(
       decoration: InputDecoration(
         hintText: hintText,
-        hintStyle: AppTextStyles.styleRegular16.copyWith(
+        hintStyle: AppTextStyles.styleRegular16(context).copyWith(
           color: Color(0xffAAAAAA),
         ),
         fillColor: Color(0xffFAFAFA),

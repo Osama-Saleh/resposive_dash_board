@@ -13,10 +13,10 @@ class TransactionHistory extends StatelessWidget {
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Text('Transaction History', style: AppTextStyles.styleSemiBold20),
+            Text('Transaction History', style: AppTextStyles.styleSemiBold20(context)),
             Text(
               'See all',
-              style: AppTextStyles.styleMedium16.copyWith(
+              style: AppTextStyles.styleMedium16(context).copyWith(
                 color: Color(0xff4EB7F2),
               ),
             ),
@@ -25,7 +25,7 @@ class TransactionHistory extends StatelessWidget {
         SizedBox(height: 10),
         Text(
           '13 April 2022',
-          style: AppTextStyles.styleMedium16.copyWith(color: Color(0xff666666)),
+          style: AppTextStyles.styleMedium16(context).copyWith(color: Color(0xff666666)),
         ),
         TransactionHistoryList(),
       ],

@@ -10,7 +10,7 @@ class QuickInvoiceHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Text('Quick Invoice', style: AppTextStyles.styleSemiBold16),
+        Text('Quick Invoice', style: AppTextStyles.styleSemiBold16(context)),
         Spacer(),
         Container(
           decoration: BoxDecoration(
